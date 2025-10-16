@@ -1,5 +1,5 @@
 # Unique Fernet-based file encryption/decryption tool
-# Author: (your name or leave blank)
+# Author: Sai_shivani
 # This script encrypts or decrypts files using a generated key.
 # Usage:
 #   python encrypt_decrypt.py lock <input> <output> <keyfile>
