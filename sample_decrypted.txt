@@ -1,0 +1,8 @@
+Python is fun to learn.
+This program counts words in a file.
+My name is Shivani
+
+
+    
+    
+    
